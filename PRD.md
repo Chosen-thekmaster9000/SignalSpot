@@ -3,9 +3,6 @@
 # Project Title
 Campus Mobile Network Coverage Monitoring and Reporting System
 
-# Project App Name
-SignalSpot.
-
 ## 1. Project Overview
 
 This project is about the poor network connection students experience around Babcock University. Many students use networks like MTN, Airtel and Glo, but sometimes the connection is very slow or there is no signal at all.
@@ -60,8 +57,30 @@ Students should be able to select their network provider, such as MTN, Airtel or
 ### 6.5 Report Updates
 Students should be able to see when a report was submitted so they can judge how recent the information is.
 
-## 7. MVP (First Version) of app Signal Spot
-For the first version of this project, we want to focus on the basic features that will make SignalSpot useful to students.
+### 6.6 Functional Requirements
+
+The system should be able to perform the following functions:
+
+- Allow students to submit reports about poor network connection.
+- Allow students to select their network provider (MTN, Airtel or Glo).
+- Allow students to specify the location where they experienced network problems.
+- Allow students to describe the type of network issue they experienced.
+- Allow students to view reports submitted by other students.
+- Display the date each report was submitted.
+
+### 6.7 Non-Functional Requirements
+
+The system should also meet the following requirements:
+
+- **Usability:** The platform should be simple and easy for students to use.
+- **Performance:** The system should load pages and display reports without unnecessary delays.
+- **Reliability:** The system should store submitted reports correctly and avoid losing information.
+- **Security:** Students' personal information should be protected.
+- **Availability:** Students should be able to access the platform whenever they need it, subject to service availability.
+- **Scalability:** The system should be able to handle more students and reports as usage increases.
+
+## 7. MVP (First Version)
+For the first version of this project, we want to focus on the basic features that will make the system useful to students.
 Students should be able to submit reports when they experience poor network connection. They should be able to select their network provider, state the location where the problem occurred and describe the issue they experienced.
 Other students should also be able to view these reports so they can know which areas have been reported to have network problems.
 We will also include the date each report was submitted so students can tell how recent the information is.
