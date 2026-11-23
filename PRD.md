@@ -2,7 +2,9 @@
 
 # Project Title
 Campus Mobile Network Coverage Monitoring and Reporting System
-#Project App Name: SignalSpot.
+
+# Project App Name
+SignalSpot.
 
 ## 1. Project Overview
 
