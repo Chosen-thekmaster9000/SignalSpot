@@ -2,6 +2,7 @@
 
 # Project Title
 Campus Mobile Network Coverage Monitoring and Reporting System
+#Project App Name: SignalSpot.
 
 ## 1. Project Overview
 
@@ -57,8 +58,8 @@ Students should be able to select their network provider, such as MTN, Airtel or
 ### 6.5 Report Updates
 Students should be able to see when a report was submitted so they can judge how recent the information is.
 
-## 7. MVP (First Version)
-For the first version of this project, we want to focus on the basic features that will make the system useful to students.
+## 7. MVP (First Version) of app Signal Spot
+For the first version of this project, we want to focus on the basic features that will make SignalSpot useful to students.
 Students should be able to submit reports when they experience poor network connection. They should be able to select their network provider, state the location where the problem occurred and describe the issue they experienced.
 Other students should also be able to view these reports so they can know which areas have been reported to have network problems.
 We will also include the date each report was submitted so students can tell how recent the information is.
