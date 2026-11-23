@@ -79,6 +79,33 @@ The system should also meet the following requirements:
 - **Availability:** Students should be able to access the platform whenever they need it, subject to service availability.
 - **Scalability:** The system should be able to handle more students and reports as usage increases.
 
+### 6.8 MoSCoW Prioritisation
+
+MoSCoW prioritisation helps us decide which features are most important and which ones can be added later. It divides the features into four categories: Must Have, Should Have, Could Have and Won't Have.
+
+**Must Have**
+- Students must be able to report poor network connections.
+- Students must be able to select their network provider (MTN, Airtel or Glo).
+- Students must be able to state where they experienced the problem.
+- Students must be able to view reports submitted by other students.
+
+**Should Have**
+- Reports should display the date they were submitted.
+- Students should be able to describe the type of network problem they experienced.
+- The platform should be easy to navigate and understand.
+
+**Could Have**
+- Students could be able to filter reports by network provider.
+- Students could be able to see which areas have the most network complaints.
+- Students could be able to add more details to their reports in the future.
+
+**Won't Have (For Now)**
+- A live network speed test.
+- Direct integration with MTN, Airtel or Glo.
+- A feature that automatically detects a student's network connection.
+
+These features are not part of the first version of SignalSpot, but they may be considered for future updates.
+
 ## 7. MVP (First Version)
 For the first version of this project, we want to focus on the basic features that will make the system useful to students.
 Students should be able to submit reports when they experience poor network connection. They should be able to select their network provider, state the location where the problem occurred and describe the issue they experienced.
